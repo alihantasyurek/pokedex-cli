@@ -7,11 +7,11 @@ async function main() {
 
     rl.prompt();
     rl.on('line', async (line) => {
-      const command = cleanInput(line).at(0);
+      const [command, ...args] = cleanInput(line);
 
       if (command) {
         if (Object.hasOwn(commands, command)) {
-          await commands[command].callback(state);
+          await commands[command].callback(state, ...args);
         } else {
           console.log('Unknown command');
         }

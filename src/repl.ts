@@ -23,5 +23,6 @@ export const initState = (): State => {
     pokeAPI: new PokeAPI(300_000),
     nextLocationsURL: null,
     prevLocationsURL: null,
+    pokedex: {},
   };
 };
