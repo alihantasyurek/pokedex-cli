@@ -1,6 +1,7 @@
 import { createInterface } from 'node:readline';
 import { getCommands } from './command.js';
 import { State } from './state.js';
+import { PokeAPI } from './pokeapi.js';
 
 export const cleanInput = (input: string): string[] => {
   if (!input.trim().length) return [];
@@ -16,5 +17,11 @@ export const initState = (): State => {
 
   const commands = getCommands();
 
-  return { rlInterface: rl, commands };
+  return {
+    rlInterface: rl,
+    commands,
+    pokeAPI: new PokeAPI(),
+    nextLocationsURL: null,
+    prevLocationsURL: null,
+  };
 };
