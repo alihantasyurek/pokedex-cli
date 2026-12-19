@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "test": "vitest --run",
+    "test": "npm run build && vitest --run",
     "build": "npx tsc",
     "start": "node dist/main.js",
     "dev": "npm run build && npm run start"

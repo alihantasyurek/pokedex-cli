@@ -16,7 +16,7 @@ describe.each([
   },
   {
     input: '',
-    expected: [''],
+    expected: [],
   },
 ])('cleanInput($input)', ({ input, expected }) => {
   it(`Expected: ${expected}`, () => {
