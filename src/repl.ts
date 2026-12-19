@@ -20,7 +20,7 @@ export const initState = (): State => {
   return {
     rlInterface: rl,
     commands,
-    pokeAPI: new PokeAPI(),
+    pokeAPI: new PokeAPI(300_000),
     nextLocationsURL: null,
     prevLocationsURL: null,
   };
